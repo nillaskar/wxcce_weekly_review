@@ -54,7 +54,8 @@ ServiceNow when the sources differ.
 - One row per reviewed incident
 - Exact header order from the sample sheet
 - Leadership-oriented summary text with the exact problem, actual customer
-  impact, and the explicit fix or mitigation step taken
+  impact, and the explicit fix or mitigation step taken, check for RCA or RFO attachement
+  and update the summary accordingly.
 - Explicit classification for `True P1/P2`, `Primary Incident?`, `Implicated
   Component`, `RC Type for MBER`, `Customer Prod Impact`, `Contract SLA`, and
   `RCA Needed`
